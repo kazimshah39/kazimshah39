@@ -1,6 +1,19 @@
 ![Syed Kazim Ali Shah — Full-stack developer](assets/profile.png)
 
-I’m a Senior Developer at WebPlover and the primary developer of PloverCRM. I work with teammates on the PHP backend, React web app and React Native mobile app. I also publish independent apps and developer tools under [SnipNFix](https://snipnfix.com/).
+I’m a Senior Developer at WebPlover and the primary developer of PloverCRM. I work with teammates on the PHP backend, React web app and React Native mobile app.
+
+I also build independent software. I take projects from the first working version through testing, deployment and hosting. You can try my [apps and browser tools](https://snipnfix.com/) or read about the [engineering decisions behind them](https://snipnfix.com/work).
+
+## Web products and Chrome extensions
+
+I built [DomainAgeLookup](https://domainagelookup.com/) so people can check a domain in the browser, [export a list to CSV](https://domainagelookup.com/bulk-domain-age-checker) or integrate the same lookup into their own software through a [REST API](https://domainagelookup.com/api).
+
+I’ve published four Chrome extensions:
+
+- [DoFollow Link Highlighter](https://chromewebstore.google.com/detail/cdikgkcfkbkkhhmmjeopjgjkjnbfcfgb) — Distinguish internal and external dofollow links on a page. Over 2,000 installations as of December 2026.
+- [Keybridge](https://chromewebstore.google.com/detail/ggjjcdjcccabfikiepmnhcjdaabefplf) — Use Apple Passwords from Chrome on macOS.
+- [DomainAgeLookup](https://chromewebstore.google.com/detail/joldonaephlaeiinghphopccgehehnfo) — Check a site’s registration details without leaving the page.
+- [Random Email Generator](https://chromewebstore.google.com/detail/gmgkmobepmfpjcpaajdjklkdjmldfnmi) — Generate sample email addresses for form testing.
 
 ## Web and mobile projects
 
@@ -21,4 +34,4 @@ I’m a Senior Developer at WebPlover and the primary developer of PloverCRM. I 
 
 ## Work with me
 
-I take on remote freelance and part-time projects worldwide. If you need a CRM integration, a WordPress or WooCommerce customization, or help with a web or mobile app, [tell me about your project](https://snipnfix.com/contact) or [message me on LinkedIn](https://www.linkedin.com/in/syed-kazim-ali-shah/).
+I take on remote freelance and part-time projects worldwide. If you need a CRM integration, a WordPress or WooCommerce customization, or help with a web or mobile app, [tell me about your project](https://snipnfix.com/contact?topic=freelance) or [message me on LinkedIn](https://www.linkedin.com/in/syed-kazim-ali-shah/).
